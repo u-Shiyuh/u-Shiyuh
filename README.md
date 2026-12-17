@@ -28,7 +28,9 @@
 [![Developer Associate](https://img.shields.io/badge/AWS-Developer%20Associate-1A73E8?style=flat&logo=amazonwebservices&logoColor=white)](https://www.credly.com/users/king-matthew-ochoa)
 
 ### 🌱 Learning
-Agentic orchestration · LLM evaluation · Fine-tuning
+Agentic orchestration · LLM evaluation · Fine-tuning · Nihongo 🇯🇵 (日本語)
+
+I'm studying Japanese with my own Anki tool, **[notes-to-anki](https://github.com/u-Shiyuh/notes-to-anki)**. It's a Python script that builds JLPT N5/N4 decks through AnkiConnect: kana, core kanji, verbs, vocabulary, and numbers & time.
 
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/king-matthew-ochoa) · [Medium](https://medium.com/@xmatthewochoa) · [Email](mailto:xmatthewochoa@gmail.com)
