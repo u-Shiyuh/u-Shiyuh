@@ -32,8 +32,6 @@
 ### 🌱 Learning
 Agentic orchestration · LLM evaluation · Fine-tuning · Nihongo 🇯🇵 (日本語)
 
-I'm studying Japanese with my own Anki tool, **[notes-to-anki](https://github.com/u-Shiyuh/notes-to-anki)**. It's a Python script that builds JLPT N5/N4 decks through AnkiConnect: kana, core kanji, verbs, vocabulary, and numbers & time.
-
 ### 🐍 Contributions
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/u-Shiyuh/u-Shiyuh/output/github-snake-dark.svg" />
