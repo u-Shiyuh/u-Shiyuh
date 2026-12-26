@@ -17,13 +17,6 @@
 - RAG pipelines and vector databases
 - Cloud cost optimization
 
-### 🛠️ Featured Projects
-| Project | What it does | Stack |
-|---|---|---|
-| [Agentic-Chatbot-with-Memory](https://github.com/u-Shiyuh/Agentic-Chatbot-with-Memory) | Chatbot agent with conversation memory, containerized and deployed to Bedrock AgentCore Runtime | Python · Docker · Bedrock AgentCore |
-| [getting-started-with-AgentCore](https://github.com/u-Shiyuh/getting-started-with-AgentCore) | Walkthrough deploying a LangGraph agent (BTC price checker) on Amazon Bedrock AgentCore | LangGraph · Bedrock AgentCore |
-| [notes-to-anki](https://github.com/u-Shiyuh/notes-to-anki) | Builds JLPT N5/N4 Anki decks (kana, kanji, verbs, vocab) via AnkiConnect | Python · AnkiConnect |
-
 ### 🏆 Highlights
 - Shipped AI chatbots and agents used by the **United Nations** on a humanitarian mission
 - Led a GenAI training program at FactSet Manila
