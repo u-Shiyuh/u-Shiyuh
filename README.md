@@ -41,5 +41,7 @@ Agentic orchestration · LLM evaluation · Fine-tuning · Nihongo 🇯🇵 (日�
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/king-matthew-ochoa) · [Medium](https://medium.com/@xmatthewochoa) · [Email](mailto:xmatthewochoa@gmail.com)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/u-Shiyuh)
+
 ### ⚡ Fun Fact
 I like my coffee with oat milk :D
