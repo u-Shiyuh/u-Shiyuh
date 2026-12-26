@@ -1,8 +1,8 @@
 # 👋 Hi, I’m King Matthew Ochoa
 
-<a href="https://github.com/u-Shiyuh"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF9900&width=520&lines=Data+%26+AI+Engineering+Lead;Building+production+GenAI+on+AWS;Multi-agent+systems+on+Amazon+Bedrock;RAG+%C2%B7+Agents+%C2%B7+LLM+evaluation" alt="Typing headline" /></a>
+<a href="https://github.com/u-Shiyuh"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF9900&width=520&lines=Data+nerd+%F0%9F%93%8A;Building+with+LLMs;Agents+%C2%B7+RAG+%C2%B7+GenAI+on+AWS;Learning+%E6%97%A5%E6%9C%AC%E8%AA%9E" alt="Typing headline" /></a>
 
-**Data & AI Engineering Lead** building production GenAI on AWS. On the side, helping **[HELP.NGO](https://www.help.ngo/)** with AI for humanitarian work.
+Hi, I'm King! I love data, and these days I use it to build things with LLMs on AWS. On the side, I help [HELP.NGO](https://www.help.ngo/) with AI for humanitarian work. Also, I love my coffee with oat milk ☕
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
@@ -42,6 +42,3 @@ Agentic orchestration · LLM evaluation · Fine-tuning · Nihongo 🇯🇵 (日�
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@xmatthewochoa)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xmatthewochoa@gmail.com)
 [![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/u-Shiyuh)
-
-### ⚡ Fun Fact
-I like my coffee with oat milk :D
