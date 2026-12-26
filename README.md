@@ -13,6 +13,7 @@
 ### 🔭 Working On
 - Multi-agent AI platforms on Bedrock
 - RAG pipelines and vector databases
+- Cloud cost optimization
 
 ### 🏆 Highlights
 - Shipped AI chatbots and agents used by the **United Nations** on a humanitarian mission
