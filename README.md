@@ -1,6 +1,6 @@
 # 👋 Hi, I’m King Matthew Ochoa
 
-**Senior Data Scientist / AI Engineer** building production GenAI on AWS. On the side, helping **[HELP.NGO](https://www.help.ngo/)** with AI for humanitarian work.
+**Data & AI Engineering Lead** building production GenAI on AWS. On the side, helping **[HELP.NGO](https://www.help.ngo/)** with AI for humanitarian work.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
