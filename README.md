@@ -1,4 +1,6 @@
-# 👋 Hi, I’m King Matthew Ochoa
+# King Matthew Ochoa 👋
+
+<sub>DATA & AI ENGINEERING LEAD</sub>
 
 <a href="https://github.com/u-Shiyuh"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF9900&width=520&lines=Data+nerd+%F0%9F%93%8A;Building+with+LLMs;Agents+%C2%B7+RAG+%C2%B7+GenAI+on+AWS;Learning+%E6%97%A5%E6%9C%AC%E8%AA%9E" alt="Typing headline" /></a>
 
